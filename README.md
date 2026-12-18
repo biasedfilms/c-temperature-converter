@@ -1,26 +1,7 @@
-# Temperature Converter (C)
+# Temperature Converter
 
-A small terminal app I made to practice C. Pick a starting unit, enter a temperature, and convert it to another unit.
+I wrote this menu-driven converter to practice input handling in C. It converts between Celsius, Fahrenheit and Kelvin.
 
-### Features
-- Convert between Celsius, Fahrenheit, and Kelvin
-- Basic input checks (including temperatures below absolute zero)
-- Simple menu that runs in the terminal
+A minus sign alone doesn't tell you whether a temperature is valid. For example, −40 °C converts to −40 °F, but −40 K falls below absolute zero. The program checks the limit for the scale you picked.
 
-### Run it
-
-With `make`:
-
-```sh
-make
-./temp-converter
-```
-
-Or compile it directly with Clang or GCC:
-
-```sh
-cc -std=c11 -Wall -Wextra -Wpedantic main.c -o temp-converter
-./temp-converter
-```
-
-Enter `0` from the main menu to exit.
+The menu stays open between conversions. Enter `0` at the main menu to quit.
